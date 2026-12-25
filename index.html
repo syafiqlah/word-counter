@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Word &amp; Character Counter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Word &amp; Character Counter</h1>
+      <p class="subtitle">Type or paste your text below for instant, real-time statistics.</p>
+    </header>
+
+    <section class="stats-grid" aria-label="Text statistics">
+      <div class="stat-card">
+        <span class="stat-value" id="word-count">0</span>
+        <span class="stat-label">Words</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="char-with-spaces">0</span>
+        <span class="stat-label">Characters (with spaces)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="char-without-spaces">0</span>
+        <span class="stat-label">Characters (no spaces)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="sentence-count">0</span>
+        <span class="stat-label">Sentences</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value" id="reading-time">0 min</span>
+        <span class="stat-label">Est. Reading Time</span>
+      </div>
+    </section>
+
+    <section class="editor-section">
+      <label for="text-input" class="sr-only">Text input</label>
+      <textarea
+        id="text-input"
+        placeholder="Start typing or paste your text here..."
+        rows="12"
+        autofocus
+      ></textarea>
+      <div class="actions">
+        <button type="button" id="clear-btn" class="btn-clear" disabled>Clear Text</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
